@@ -1,8 +1,8 @@
-### Explanation
+### Explanation:
 -R
 Removes the file access ACL only.
 
-### command
+### command:
 chacl -R pathname...
 
-### Snap
+### Snap:
