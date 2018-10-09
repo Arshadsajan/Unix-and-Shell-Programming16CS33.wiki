@@ -4,4 +4,3 @@ Set the access ACL recursively for each subtree rooted at pathname(s). This opti
 
 ### Command:
 chacl -r pathname...
-### Snap:
