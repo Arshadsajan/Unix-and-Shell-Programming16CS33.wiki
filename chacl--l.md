@@ -4,5 +4,3 @@ Lists the access ACL and possibly the default ACL associated with the specified 
 
 ### Command:
 chacl -l pathname...
-
-### Snap:
